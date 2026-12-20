@@ -12,7 +12,7 @@
 
 Data Scientist who loves machine learning, data analytics and data engineering
 
-🔭 &nbsp;I'm currently working on two projects... **A Predictive health monitoring system, Traffic Sign Recognition and an Azure pipeline**  
+🔭 &nbsp;I'm currently working on three projects... **A Predictive health monitoring system, Traffic Sign Recognition and an Azure pipeline**  
 🌱 &nbsp;I'm currently learning **Microsoft Azure Data &amp; AI Fundamentals**
 
 ### 🛠️ Tech Stack
@@ -50,9 +50,15 @@ Data Scientist who loves machine learning, data analytics and data engineering
 
 ### 📈 Contribution Graph
 
+
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanielAnthonyJones&bg_color=00000000&color=65a30d&line=65a30d&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DanielAnthonyJones&bg_color=00000000&color=65a30d&line=65a30d&point=c9d1d9&area=true&hide_border=true"
+    alt="Daniel Anthony Jones GitHub activity graph"
+  />
 </p>
+
 
 ### 💭 Dev Quote
 
